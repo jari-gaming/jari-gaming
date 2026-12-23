@@ -30,6 +30,6 @@
     <animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.2s" repeatCount="indefinite" />
   </circle>
 
-  <text x="450" y="92" fill="#00B4FF" font-family="Fira Code, JetBrains Mono, Segoe UI, monospace" font-size="64" font-weight="800" text-anchor="middle" letter-spacing="4">JARI-GAMING</text>
+  <text x="450" y="92" fill="#00B4FF" font-family="Fira Code, JetBrains Mono, Segoe UI, monospace" font-size="62" font-weight="800" text-anchor="middle" letter-spacing="4">PRINCE MEHAR</text>
   <text x="450" y="132" fill="#E2E8F0" font-family="Fira Code, JetBrains Mono, monospace" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="2.5">GIFARI RAHMAN // CYBERSECURITY • AI • FULL-STACK DEV</text>
 </svg>

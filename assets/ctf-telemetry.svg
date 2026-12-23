@@ -13,7 +13,7 @@
 
   <rect x="2" y="2" width="846" height="216" rx="8" fill="#050505" stroke="#00B4FF" stroke-width="1.5" stroke-opacity="0.5" />
 
-  <text x="25" y="34" fill="#00B4FF" font-family="Fira Code, JetBrains Mono, monospace" font-size="13" font-weight="700" letter-spacing="1.5">[+] TELEMETRY // JARI-GAMING CAPABILITY MATRIX</text>
+  <text x="25" y="34" fill="#00B4FF" font-family="Fira Code, JetBrains Mono, monospace" font-size="13" font-weight="700" letter-spacing="1.5">[+] TELEMETRY // PRINCE MEHAR CAPABILITY MATRIX</text>
   <circle cx="818" cy="29" r="5" fill="#00B4FF">
     <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
   </circle>

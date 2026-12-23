@@ -1,5 +1,5 @@
 <!-- ========================================================= -->
-<!--              JARI-GAMING // BLUE TEAM & SEC OPS           -->
+<!--             PRINCE MEHAR // BLUE TEAM & SEC OPS           -->
 <!-- ========================================================= -->
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=00B4FF&center=true&vCenter=true&width=900&height=90&lines=%5B%2B%5D+Initializing+jari-gaming+security+%26+dev+environment...;%5B%2B%5D+Informatics+Engineering+%7C+Cybersecurity+%26+CTF+Enthusiast;%5B%2B%5D+Full-Stack+Development+%E2%80%A2+Secure+REST+APIs;%5B%2B%5D+AI+%26+Data+Science+%E2%80%A2+Python+%E2%80%A2+Linux;%5B%2B%5D+Analyze+the+system.+Secure+the+architecture."
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=00B4FF&center=true&vCenter=true&width=900&height=90&lines=%5B%2B%5D+Initializing+Prince+Mehar+security+%26+dev+environment...;%5B%2B%5D+Informatics+Engineering+%7C+Cybersecurity+%26+CTF+Enthusiast;%5B%2B%5D+Full-Stack+Development+%E2%80%A2+Secure+REST+APIs;%5B%2B%5D+AI+%26+Data+Science+%E2%80%A2+Python+%E2%80%A2+Linux;%5B%2B%5D+Analyze+the+system.+Secure+the+architecture."
     width="100%"
     alt="Typing Animation"
   />
@@ -216,11 +216,14 @@
   <a href="mailto:rizkysaja898@gmail.com">
     <img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=00B4FF" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/gifari-rahman-56a4b4290">
     <img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=00B4FF" />
   </a>
-  <a href="https://www.instagram.com/">
+  <a href="https://www.instagram.com/gifarirahman_exp">
     <img src="https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=00B4FF" />
+  </a>
+  <a href="https://prince-mehar.vercel.app/">
+    <img src="https://img.shields.io/badge/Portofolio-050505?style=for-the-badge&logo=Google&logoColor=00B4FF" />
   </a>
 </p>
 
@@ -234,5 +237,5 @@
 </p>
 
 <p align="center">
-  <code>[!] PAYLOAD EXECUTED // CONNECTION TERMINATED // JARI-GAMING</code>
+  <code>[!] PAYLOAD EXECUTED // CONNECTION TERMINATED // PRINCE MEHAR</code>
 </p>
