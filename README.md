@@ -3,7 +3,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="JARI-GAMING" />
+  <img src="./assets/header.svg" width="100%" alt="Prince Mehar" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 | FIELD | VALUE |
 |---|---|
-| ![](https://img.shields.io/badge/NAME-050505?style=flat-square&logoColor=00B4FF) | Gifari Rahman (`jari-gaming`) |
+| ![](https://img.shields.io/badge/NAME-050505?style=flat-square&logoColor=00B4FF) | Gifari Rahman (`Prince Mehar`) |
 | ![](https://img.shields.io/badge/ROLE-050505?style=flat-square&logoColor=00B4FF) | Informatics Engineering Student · Developer · CTF Player |
 | ![](https://img.shields.io/badge/PRIMARY-050505?style=flat-square) | Cybersecurity · Web & Backend APIs · AI & Data Science |
 | ![](https://img.shields.io/badge/SECONDARY-050505?style=flat-square) | Web Exploitation · Network Security · Machine Learning |
