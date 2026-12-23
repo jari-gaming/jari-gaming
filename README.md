@@ -109,6 +109,7 @@
   <img src="https://img.shields.io/badge/JavaScript-050505?style=for-the-badge&logo=javascript&logoColor=00B4FF" />
   <img src="https://img.shields.io/badge/SQL-050505?style=for-the-badge&logo=postgresql&logoColor=00B4FF" />
   <img src="https://img.shields.io/badge/Bash-050505?style=for-the-badge&logo=gnubash&logoColor=00B4FF" />
+  <img src="https://img.shields.io/badge/Rust-050505?style=for-the-badge&logo=rust&logoColor=00B4FF%22" />
 </p>
 
 **03 // Web, Data & Cloud**
@@ -175,6 +176,7 @@
 - Web Application Firewalls (WAF) & Endpoint Protection
 - Authentication Security & Token Hardening
 - Data Privacy & Phishing Defense
+- Bug Hunter
 
 **[02] AI & Data Science**
 - Exploratory Data Analysis with Python, Pandas & SQL
